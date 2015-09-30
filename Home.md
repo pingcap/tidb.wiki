@@ -1,2 +1,1 @@
-Welcome to the tidb wiki!
-kukhhk
+Welcome to the TiDB wiki!
