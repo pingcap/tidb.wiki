@@ -8,5 +8,5 @@ The links below provide access to the TiDB user documents.
 ## Design Documentation
 
 The links below provide access to the TiDB design documents.
-- [TiDB Design Documents](https://github.com/pingcap/tidb/tree/master/docs/design)
+- [TiDB Design Documents](../Design-Documents)
 - [TiDB HTTP API](https://github.com/pingcap/tidb/blob/master/docs/tidb_http_api.md)
