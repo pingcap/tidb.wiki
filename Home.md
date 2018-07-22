@@ -8,5 +8,5 @@ The links below provide access to the TiDB user documents.
 ## Developer Documentation
 
 The links below provide access to the TiDB developer documents.
-- [TiDB Design Documents](https://github.com/google/benchmark)
+- [TiDB Design Documents](https://github.com/pingcap/tidb/wiki/Design-Documents)
 - [TiDB HTTP API](https://github.com/pingcap/tidb/blob/master/docs/tidb_http_api.md)
