@@ -11,6 +11,7 @@ A proposal template: [TEMPLATE.md](https://github.com/pingcap/tidb/tree/master/d
 ## In Progress
 
 - [Proposal: A SQL Planner based on the Volcano/Cascades model](https://github.com/pingcap/tidb/blob/master/docs/design/2018-08-29-new-planner.md)
+- [Proposal: Implement Radix Hash Join](https://github.com/pingcap/tidb/blob/master/docs/design/2018-09-21-radix-hashjoin.md)
 
 ## Completed
 
