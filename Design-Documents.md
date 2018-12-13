@@ -7,6 +7,7 @@ A proposal template: [TEMPLATE.md](https://github.com/pingcap/tidb/tree/master/d
 - [A new storage row format for efficient decoding](https://github.com/pingcap/tidb/blob/master/docs/design/2018-07-19-row-format.md)
 - [A new command to restore dropped table](https://github.com/pingcap/tidb/blob/master/docs/design/2018-08-10-restore-dropped-table.md)
 - [Infer the System Timezone of a TiDB cluster via TZ environment variable](./2018-09-10-adding-tz-env.md)
+- [Support SQL Plan Management](https://github.com/pingcap/tidb/blob/master/docs/design/2018-12-11-sql-plan-management.md)
 
 ## In Progress
 
